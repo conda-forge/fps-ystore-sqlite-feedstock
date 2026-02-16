@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.0"
+  version: "0.1.1"
 
 package:
   name: fps-ystore-sqlite
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-ystore-sqlite/fps_ystore_sqlite-${{ version }}.tar.gz
-    sha256: 98b9e7eb6831741a8ce1cb87db4dedbed1bdfea44bb073e965574f66fd20c11a
+    sha256: b5eb1739eb7bfe32c8a8f2c5db2401f639bcb699f07aec58e667505fdeee897a
 
 build:
   noarch: python
@@ -24,8 +24,7 @@ requirements:
     - uv-build
   run:
     - python >=${{ python_min }}
-    - pycrdt >=0.9.0,<0.13.0
-    - jupyverse-api >=0.13.0,<0.14.0
+    - jupyverse-api >=0.14.0,<0.15.0
     - sqlite-anyio >=0.2.0,<0.3.0
 
 tests:
