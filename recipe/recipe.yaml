@@ -24,8 +24,13 @@ requirements:
     - uv-build
   run:
     - python >=${{ python_min }}
-    - jupyverse-api >=0.14.0,<0.15.0
-    - sqlite-anyio >=0.2.0,<0.3.0
+    - anyio
+    - fps
+    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-ystore >=0.1.0,<0.2.0
+    - sqlite-anyio >=0.2.4,<0.3.0
+    - pydantic
+    - typing_extensions >=4.15.0,<5.0.0
 
 tests:
   - python:
