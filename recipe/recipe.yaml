@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.3"
+  version: "0.2.4"
 
 package:
   name: fps-ystore-sqlite
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-ystore-sqlite/fps_ystore_sqlite-${{ version }}.tar.gz
-    sha256: 9cc9c89aaf215c485a585a55a357c7ec9eeeffc82e03158fb29dfee777557dc4
+    sha256: 5186d922dfe3808225aea868035d0ae08f9c1c6c95fd81ab5d0612fb792ee4a0
 
 build:
   noarch: python
